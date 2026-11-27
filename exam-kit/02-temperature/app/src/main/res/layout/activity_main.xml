@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【改6：布局】不需要碰公式。所有被 Java 访问的控件 ID 要保持对应。 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/formTitle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/form_title" android:textSize="24sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/form_description" android:layout_marginBottom="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/input1_label" android:labelFor="@id/input1" />
+        <EditText android:id="@+id/input1" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" />
+        <LinearLayout android:id="@+id/field2Group" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/input2_label" android:labelFor="@id/input2" />
+            <EditText android:id="@+id/input2" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="48dp"
+                android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/field3Group" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/input3_label" android:labelFor="@id/input3" />
+            <EditText android:id="@+id/input3" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="48dp"
+                android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/genderSection" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/gender_label" />
+            <RadioGroup android:id="@+id/genderGroup" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal">
+                <RadioButton android:id="@+id/maleRadio" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/male" />
+                <RadioButton android:id="@+id/femaleRadio" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/female" />
+            </RadioGroup>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/choiceSection" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/choice_label" />
+            <Spinner android:id="@+id/choiceSpinner" android:layout_width="match_parent"
+                android:layout_height="48dp" android:contentDescription="@string/choice_label" />
+        </LinearLayout>
+        <Button android:id="@+id/calculateButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/calculate" />
+        <Button android:id="@+id/exampleButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/fill_example" />
+        <Button android:id="@+id/clearButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/clear" />
+    </LinearLayout>
+</ScrollView>

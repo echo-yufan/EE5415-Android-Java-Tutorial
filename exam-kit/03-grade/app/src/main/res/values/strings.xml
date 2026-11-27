@@ -1,0 +1,26 @@
+<resources>
+    <!-- 【改7：题目文字/单位/小数位】翻译时 values-zh 中的 name 必须相同。 -->
+    <string name="app_name">Grade Ready</string>
+    <string name="form_title">Grade calculator</string>
+    <string name="form_description">Coursework 40% + exam 60%. Both scores are 0–100.</string>
+    <string name="input1_label">Coursework score (40%)</string>
+    <string name="input2_label">Exam score (60%)</string>
+    <string name="input3_label">Third number</string>
+    <string name="gender_label">Gender</string>
+    <string name="male">Male</string><string name="female">Female</string>
+    <string name="choice_label">Conversion direction</string>
+    <string-array name="choice_options"><item>Celsius to Fahrenheit</item><item>Fahrenheit to Celsius</item></string-array>
+    <string name="calculate">Calculate</string><string name="fill_example">Fill example</string>
+    <string name="clear">Clear inputs</string><string name="back">Back to inputs</string>
+    <string name="about">About</string><string name="about_text">Java + XML ready-to-edit starter. Long press the title for an example.</string>
+    <string name="required">This field is required</string><string name="invalid_number">Enter a finite number; decimal separator is a dot.</string>
+    <string name="range_error">Range: %1$.2f to %2$.2f (inclusive)</string>
+    <string name="integer_required">Enter a whole number</string><string name="choose_gender">Select a gender</string>
+    <string name="calculation_error">Cannot calculate: check the values, units and formula constraints.</string>
+    <string name="invalid_result">Missing or invalid result data</string>
+    <string name="result_title">Calculation report</string>
+    <string name="result_format">Final score: %1$.2f</string>
+    <string name="detail_line">%1$s: %2$.2f\n</string>
+    <string name="result_note">A ≥80, B ≥70, C ≥60, otherwise D.</string>
+    <string-array name="category_labels"><item>A</item><item>B</item><item>C</item><item>D</item></string-array>
+</resources>

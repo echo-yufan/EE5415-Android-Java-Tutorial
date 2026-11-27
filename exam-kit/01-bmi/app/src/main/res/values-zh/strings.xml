@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">BMI 即用工程</string>
+    <string name="form_title">BMI 计算器</string>
+    <string name="form_description">成人示例：身高、体重、年龄、性别。</string>
+    <string name="input1_label">身高（cm）</string><string name="input2_label">体重（kg）</string><string name="input3_label">年龄（岁）</string>
+    <string name="gender_label">性别</string><string name="male">男</string><string name="female">女</string>
+    <string name="choice_label">转换方向</string>
+    <string-array name="choice_options"><item>摄氏 → 华氏</item><item>华氏 → 摄氏</item></string-array>
+    <string name="calculate">计算 / 查看报告</string><string name="fill_example">填入示例</string>
+    <string name="clear">清空输入</string><string name="back">返回输入页</string>
+    <string name="about">关于</string><string name="about_text">Java + XML 可修改模板。长按页面标题可填入示例。</string>
+    <string name="required">此项必填</string><string name="invalid_number">请输入有限数字，小数点用英文句点。</string>
+    <string name="range_error">范围：%1$.2f 至 %2$.2f（含端点）</string><string name="integer_required">请输入整数</string>
+    <string name="choose_gender">请选择性别</string>
+    <string name="calculation_error">无法计算，请检查输入、单位和公式限制。</string><string name="invalid_result">结果数据缺失或无效</string>
+    <string name="result_title">计算报告</string><string name="result_format">BMI：%1$.2f</string>
+    <string name="detail_line">%1$s：%2$.2f\n</string>
+    <string name="result_note">成人教学阈值：&lt;18.5 / &lt;25 / &lt;30 / 其余。儿童或其他分类表按题目替换。</string>
+    <string-array name="category_labels"><item>偏瘦</item><item>正常</item><item>超重</item><item>肥胖</item></string-array>
+</resources>

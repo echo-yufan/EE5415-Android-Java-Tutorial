@@ -1,0 +1,167 @@
+[
+  {
+    "project": "00-starter",
+    "check": "correct visible input count",
+    "status": "PASS"
+  },
+  {
+    "project": "00-starter",
+    "check": "example button populates input",
+    "status": "PASS"
+  },
+  {
+    "project": "00-starter",
+    "check": "example output 20.00",
+    "status": "PASS"
+  },
+  {
+    "project": "00-starter",
+    "check": "result survives rotation",
+    "status": "PASS"
+  },
+  {
+    "project": "00-starter",
+    "check": "back returns to original populated form",
+    "status": "PASS"
+  },
+  {
+    "project": "00-starter",
+    "check": "clear empties input",
+    "status": "PASS"
+  },
+  {
+    "project": "00-starter",
+    "check": "empty submit does not open report",
+    "status": "PASS"
+  },
+  {
+    "project": "01-bmi",
+    "check": "correct visible input count",
+    "status": "PASS"
+  },
+  {
+    "project": "01-bmi",
+    "check": "example button populates input",
+    "status": "PASS"
+  },
+  {
+    "project": "01-bmi",
+    "check": "example output 22.86",
+    "status": "PASS"
+  },
+  {
+    "project": "01-bmi",
+    "check": "result survives rotation",
+    "status": "PASS"
+  },
+  {
+    "project": "01-bmi",
+    "check": "back returns to original populated form",
+    "status": "PASS"
+  },
+  {
+    "project": "01-bmi",
+    "check": "cold start remembers height and does not remember weight",
+    "status": "PASS"
+  },
+  {
+    "project": "01-bmi",
+    "check": "clear empties input",
+    "status": "PASS"
+  },
+  {
+    "project": "01-bmi",
+    "check": "empty submit does not open report",
+    "status": "PASS"
+  },
+  {
+    "project": "02-temperature",
+    "check": "correct visible input count",
+    "status": "PASS"
+  },
+  {
+    "project": "02-temperature",
+    "check": "example button populates input",
+    "status": "PASS"
+  },
+  {
+    "project": "02-temperature",
+    "check": "example output 32.00",
+    "status": "PASS"
+  },
+  {
+    "project": "02-temperature",
+    "check": "back returns to original populated form",
+    "status": "PASS"
+  },
+  {
+    "project": "02-temperature",
+    "check": "clear empties input",
+    "status": "PASS"
+  },
+  {
+    "project": "02-temperature",
+    "check": "empty submit does not open report",
+    "status": "PASS"
+  },
+  {
+    "project": "03-grade",
+    "check": "correct visible input count",
+    "status": "PASS"
+  },
+  {
+    "project": "03-grade",
+    "check": "example button populates input",
+    "status": "PASS"
+  },
+  {
+    "project": "03-grade",
+    "check": "example output 74.00",
+    "status": "PASS"
+  },
+  {
+    "project": "03-grade",
+    "check": "back returns to original populated form",
+    "status": "PASS"
+  },
+  {
+    "project": "03-grade",
+    "check": "clear empties input",
+    "status": "PASS"
+  },
+  {
+    "project": "03-grade",
+    "check": "empty submit does not open report",
+    "status": "PASS"
+  },
+  {
+    "project": "04-tip-split",
+    "check": "correct visible input count",
+    "status": "PASS"
+  },
+  {
+    "project": "04-tip-split",
+    "check": "example button populates input",
+    "status": "PASS"
+  },
+  {
+    "project": "04-tip-split",
+    "check": "example output 55.00",
+    "status": "PASS"
+  },
+  {
+    "project": "04-tip-split",
+    "check": "back returns to original populated form",
+    "status": "PASS"
+  },
+  {
+    "project": "04-tip-split",
+    "check": "clear empties input",
+    "status": "PASS"
+  },
+  {
+    "project": "04-tip-split",
+    "check": "empty submit does not open report",
+    "status": "PASS"
+  }
+]

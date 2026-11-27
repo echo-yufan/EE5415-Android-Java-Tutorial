@@ -1,68 +1,38 @@
-# EE5415 Android Java 上机教材：从安装到 BMI App
+# Android Java 上机即用包（第二版）
 
-中文教材 + 可直接打开的 Java/XML 源码 + 考场速查。以已有 BMI 作业的常见知识点为例，练习独立完成一个输入、计算、报告类 App。
+**新分支：exam-ready-java-kit。先下载完整源码，打开一个工程，再在固定位置改题。**
 
-**先打开 [考场速查](docs/00-exam-cheatsheet.md)，再按章节学习。** 需要全文搜索或离线看代码，可以打开 [教材合订本（附完整核心源码）](docs/COMPLETE-TUTORIAL.md)。下载源码：GitHub 页面绿色 **Code → Download ZIP**，解压后打开含 `settings.gradle` 的这一层目录。
+这一版按“现成框架 → 每个目录和文件的作用 → 题目变了具体改哪里”重写。五套工程都有完整 Java、XML、Manifest、Gradle wrapper 和可运行逻辑，无需先拼零散片段。
 
-> 本资料于 2026-11-27 编写，用于考前学习。允许联网搜索不一定等于允许使用预先准备的源码；考试使用范围以教师规则为准。示例没有 AI 功能或 API key。
-
-## 今晚建议路线（约 3 小时，可按剩余时间压缩）
-
-| 时间 | 做什么 | 完成标准 |
+| 需求 | 直接打开的源码目录 | 独立源码 ZIP |
 |---|---|---|
-| 0–30 分钟 | 安装/核对 SDK、打开项目、运行 | 模拟器或手机出现输入页 |
-| 30–75 分钟 | 从空项目手写输入页、校验、BMI 公式 | 175 cm / 70 kg 得到 22.86 |
-| 75–110 分钟 | 报告页、Intent、返回、清空 | 两页完整走通，空输入不崩溃 |
-| 110–145 分钟 | 中英文、菜单、旋转恢复 | 横屏可滚动，语言与菜单正常 |
-| 145–180 分钟 | 按需练习保存、数据库；计时换一道题 | 能改为温度或成绩计算器 |
+| 通用框架，复制后修改 | [00-starter](exam-kit/00-starter) | [00-starter.zip](exam-kit/archives/00-starter.zip) |
+| 类似原作业的 BMI | [01-bmi](exam-kit/01-bmi) | [01-bmi.zip](exam-kit/archives/01-bmi.zip) |
+| 单输入＋下拉框：双向温度转换 | [02-temperature](exam-kit/02-temperature) | [02-temperature.zip](exam-kit/archives/02-temperature.zip) |
+| 两项成绩＋等级 | [03-grade](exam-kit/03-grade) | [03-grade.zip](exam-kit/archives/03-grade.zip) |
+| 三项输入：小费和人数均摊 | [04-tip-split](exam-kit/04-tip-split) | [04-tip-split.zip](exam-kit/archives/04-tip-split.zip) |
 
-时间不足，先读第 1–5 章和速查。数据库、图表、架构在题目要求时再加。
+**推荐一次下载 [五套源码＋完整新教程 ZIP](exam-kit/archives/ALL-SOURCE-AND-GUIDE.zip)。** 下载单个 ZIP/APK 时打开文件后点 **Download raw file**；也可在本分支绿色 **Code → Download ZIP** 下载所有内容。
 
-## 教材目录
+**Android Studio → Open → 选一套工程，例如 exam-kit/01-bmi 这一层。不要选 app 子目录，也不要选仓库根目录。** 根目录保留第一版旧 BMI 供对照，第二版五套新工程全部在 exam-kit 内。
 
-1. [安装 Android Studio、SDK、JDK 与设备](docs/01-setup.md)
-2. [新建 Java/XML 项目与文件地图](docs/02-project-map.md)
-3. [XML 界面、输入控件与布局](docs/03-layout.md)
-4. [Java、监听器、输入校验与计算](docs/04-java-validation.md)
-5. [Activity、Intent、Bundle 与报告页](docs/05-activities.md)
-6. [菜单、图片、中英文、横屏与状态恢复](docs/06-resources-state.md)
-7. [SharedPreferences、SQLite 与历史记录](docs/07-storage.md)
-8. [把 BMI 改成其他题目：完整温度计算例子](docs/08-adapt-exercises.md)
-9. [报错排查、Logcat、APK 与提交](docs/09-troubleshooting.md)
-10. [选学：MVP/MVVM/MVI、儿童表与趋势图](docs/10-extensions.md)
-11. [验收用例与本仓库验证记录](docs/11-verification.md)
-12. [官方资料入口](docs/12-official-references.md)
+- [完整新教程：SDK、Android Java框架、每个目录和文件的作用](exam-kit/GUIDE.md)
+- [考场修改地图：拿到题目后按顺序改哪里](exam-kit/EDIT-MAP.md)
+- [完整实操：通用模板改成BMI，逐段给出替换内容](exam-kit/STARTER-TO-BMI.md)
+- [已构建的5份APK](exam-kit/apks) · [本版验证记录](exam-kit/verification/RESULTS.md)
 
-## 源码入口
+模板已接好：输入页 → 空值/数字/范围/整数校验 → 公式 → 分类 → 结果页 → 返回；另有清空、示例、菜单、中英文、滚动、旋转恢复及可开关的记住输入。支持1/2/3个数字输入，性别单选和方向下拉框可开关。
 
-| 文件 | 作用 |
-|---|---|
-| [MainActivity.java](app/src/main/java/com/example/exam/bmi/MainActivity.java) | 输入、校验、提交、菜单、保存资料 |
-| [BmiCalculator.java](app/src/main/java/com/example/exam/bmi/BmiCalculator.java) | 纯 Java 公式和分类 |
-| [ReportActivity.java](app/src/main/java/com/example/exam/bmi/ReportActivity.java) | 接收 Bundle、格式化报告、返回 |
-| [BmiDbHelper.java](app/src/main/java/com/example/exam/bmi/BmiDbHelper.java) | 每天一条 SQLite 记录 |
-| [HistoryActivity.java](app/src/main/java/com/example/exam/bmi/HistoryActivity.java) | 最近 30 个自然日的记录列表 |
-| [布局](app/src/main/res/layout) / [字符串](app/src/main/res/values/strings.xml) | 可直接参考的 XML |
-| [Manifest](app/src/main/AndroidManifest.xml) | Activity 注册和启动入口 |
+常规换题，首先改这三处：
 
-**这是重新编写的教学简化版，不是原作业的逐文件备份。** 本例只处理 18–120 岁；性别作为资料展示，不改变成人公式。分类采用题例阈值 18.5 / 25 / 30；原作业若要求儿童表、地区标准或不同边界，请按题目替换。历史页是文本列表；图表属于第 10 章的选学内容，未集成到主项目。
-
-## 打开和运行
-
-本机原 BMI 环境是旧版 Android Studio / JDK 11 / AGP 7.3.1 / Gradle 7.4 / compileSdk 32。本项目沿用它便于本机复现，并不要求新电脑降级；新版 IDE 的迁移方式见第 1 章。
-
-1. Android Studio → Open → 选择本仓库根目录。
-2. SDK Manager 安装 Android 12L / API 32 平台、Build-Tools 30.0.3、Platform-Tools；运行模拟器时还需 Emulator 和一个系统镜像。
-3. Gradle JDK 选择 JDK 11，等待 Sync；SDK 路径由本机 IDE 生成，`local.properties` 不上传。
-4. 选设备 → Run `app`。长按身高输入框可填入示例。
-5. 终端构建：Windows PowerShell 执行 ` .\gradlew.bat assembleDebug `；macOS/Linux 执行 `sh ./gradlew assembleDebug`。
-
-APK：`app/build/outputs/apk/debug/app-debug.apk`。仓库也提供 [已构建的教学 debug APK](downloads/BMI-Java-Tutorial-debug.apk)。首次构建需要联网下载 Gradle/插件；依赖缓存齐全后可尝试 `--offline`。
-
-只测试公式（Windows，有 JDK 即可，不需要 Android SDK）：
-
-```powershell
-.\scripts\test-model.ps1 -JavaHome 'D:\Program\Android\Android Studio\jre'
+```text
+app/src/main/java/com/example/examkit/FormConfig.java   输入个数、范围、开关
+app/src/main/java/com/example/examkit/Calculator.java   公式、分类
+app/src/main/res/values/strings.xml                    标签、单位、小数位
 ```
 
-把示例路径换成自己的 JDK 目录。完整手动验收见 [第 11 章](docs/11-verification.md)。
+源码中【改1】至【改7】与教程对应；MainActivity 按 A–F 区中文注释讲清初始化、点击、校验、保存和菜单。模板默认两数相加即可运行，不是等待补全的空工程。
+
+已验证环境：SDK32 / JDK11 / AGP7.3.1 / Gradle7.4。BMI实例使用成人教学范围18–120岁；儿童分类及考试指定阈值须按题目修改。温度、成绩、均摊也都是独立完整源码。
+
+如题目要SQLite历史，可参考根目录旧 app 和 [旧存储章节](docs/07-storage.md)；新模板的主流程不依赖数据库。

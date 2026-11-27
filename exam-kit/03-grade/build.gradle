@@ -1,0 +1,4 @@
+// Match the existing BMI lab environment. See docs/01-setup.md for modern IDEs.
+plugins {
+    id 'com.android.application' version '7.3.1' apply false
+}
