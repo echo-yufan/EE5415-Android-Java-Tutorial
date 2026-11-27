@@ -1,0 +1,10 @@
+empty history renders
+empty submit stays on input page
+175 cm / 70 kg = 22.86
+report survives landscape recreation
+finish returns to original inputs
+same-day submissions keep one daily record
+height preferences survive relaunch
+age preferences survive relaunch
+gender preferences survive relaunch
+weight is not restored after relaunch

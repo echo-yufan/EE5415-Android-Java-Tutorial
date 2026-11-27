@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">BMI Java Lab</string>
+    <string name="input_title">BMI calculator</string>
+    <string name="demo_scope">Adult classroom example (18+). Follow the formulas and thresholds supplied in your question.</string>
+    <string name="height">Height (cm)</string>
+    <string name="weight">Weight (kg)</string>
+    <string name="age">Age (years)</string>
+    <string name="gender">Gender (profile only)</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="calculate">Calculate / Report</string>
+    <string name="clear">Clear inputs</string>
+    <string name="history">History</string>
+    <string name="back">Back</string>
+    <string name="about">About</string>
+    <string name="about_text">Java + XML: inputs, validation, Intent, menus, preferences and SQLite. Long press height for sample inputs.</string>
+    <string name="use_example">Use example: 175 cm, 70 kg</string>
+    <string name="required">Required field</string>
+    <string name="invalid_number">Enter a valid number (decimal point: .)</string>
+    <string name="height_range">Height must be 50–250 cm</string>
+    <string name="weight_range">Weight must be 2–500 kg</string>
+    <string name="age_range">This adult example supports ages 18–120</string>
+    <string name="choose_gender">Select a gender</string>
+    <string name="invalid_data">Missing or invalid report data</string>
+    <string name="result_title">BMI report</string>
+    <string name="bmi_value">BMI: %1$.2f</string>
+    <string name="details">Height: %1$.1f cm\nWeight: %2$.1f kg\nAge: %3$d\nGender: %4$s</string>
+    <string name="reference_table">Teaching ranges:\nBMI &lt; 18.5: Underweight\n18.5 ≤ BMI &lt; 25: Normal\n25 ≤ BMI &lt; 30: Overweight\nBMI ≥ 30: Obese</string>
+    <string-array name="categories">
+        <item>Underweight</item><item>Normal</item><item>Overweight</item><item>Obese</item>
+    </string-array>
+    <string name="history_title">Last 30 calendar days (one result per day)</string>
+    <string name="history_row">%1$s    BMI %2$.2f\n</string>
+    <string name="no_history">No saved results yet.</string>
+</resources>

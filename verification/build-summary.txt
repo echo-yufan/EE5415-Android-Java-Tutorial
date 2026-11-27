@@ -1,0 +1,8 @@
+Date: 2026-11-27 (Asia/Shanghai)
+JDK: OpenJDK 11.0.13; AGP: 7.3.1; Gradle: 7.4; compileSdk/targetSdk: 32; minSdk: 23
+Model checks: 25 PASS
+assembleDebug: PASS
+lintDebug: PASS (0 errors, 2 warnings: OldTargetApi, DataExtractionRules)
+Documentation links/XML/translation parity: PASS (101 relative links)
+Android API 33 emulator checks: see smoke-results.txt
+APK SHA256: 70a4f49cb68501dac85cc152d7ea645bd1c5ffb7ec5e3a779aaa3d383ba988a9

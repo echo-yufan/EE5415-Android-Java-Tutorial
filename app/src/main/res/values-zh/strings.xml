@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">BMI Java 实验</string>
+    <string name="input_title">BMI 计算器</string>
+    <string name="demo_scope">成人课堂示例（18 岁以上）。考试以题目给出的公式和分类表为准。</string>
+    <string name="height">身高（cm）</string><string name="weight">体重（kg）</string>
+    <string name="age">年龄（岁）</string><string name="gender">性别（个人资料）</string>
+    <string name="male">男</string><string name="female">女</string>
+    <string name="calculate">计算 / 查看报告</string><string name="clear">清空输入</string>
+    <string name="history">历史记录</string><string name="back">返回</string>
+    <string name="about">关于</string>
+    <string name="about_text">Java + XML：输入、校验、Intent、菜单、偏好设置和 SQLite。长按身高输入框可填入示例。</string>
+    <string name="use_example">填入示例：175 cm，70 kg</string>
+    <string name="required">此项必填</string><string name="invalid_number">请输入有效数字（小数点用 .）</string>
+    <string name="height_range">身高须为 50–250 cm</string><string name="weight_range">体重须为 2–500 kg</string>
+    <string name="age_range">本成人示例支持 18–120 岁</string><string name="choose_gender">请选择性别</string>
+    <string name="invalid_data">报告数据缺失或无效</string><string name="result_title">BMI 报告</string>
+    <string name="bmi_value">BMI：%1$.2f</string>
+    <string name="details">身高：%1$.1f cm\n体重：%2$.1f kg\n年龄：%3$d\n性别：%4$s</string>
+    <string name="reference_table">教学分类：\nBMI &lt; 18.5：偏瘦\n18.5 ≤ BMI &lt; 25：正常\n25 ≤ BMI &lt; 30：超重\nBMI ≥ 30：肥胖</string>
+    <string-array name="categories"><item>偏瘦</item><item>正常</item><item>超重</item><item>肥胖</item></string-array>
+    <string name="history_title">最近 30 个自然日（每天保留一个结果）</string>
+    <string name="history_row">%1$s    BMI %2$.2f\n</string><string name="no_history">暂无记录，请先计算。</string>
+</resources>
